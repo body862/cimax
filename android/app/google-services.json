@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "761078623587",
+    "project_id": "cimax-59ff7",
+    "storage_bucket": "cimax-59ff7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:761078623587:android:6218261a6de6e1d07db756",
+        "android_client_info": {
+          "package_name": "com.example.cimax"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "761078623587-hmh48q0qn0jio2hggh3q3urr2ffeasf4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDuYuqhpFYvRIEu_Wxh9cYP3itmY17gU5Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "761078623587-hmh48q0qn0jio2hggh3q3urr2ffeasf4.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
